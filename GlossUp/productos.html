@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Productos - Gloss Up</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Productos Gloss Up</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="carrito.html">Carrito 🛒</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="catalogo">
+      <div class="producto">
+        <img src="img/Rhode gloss.jpg" alt="Gloss rhode">
+        <h3>Gloss rhode</h3>
+        <p>$65</p>
+        <button onclick="agregarCarrito('Gloss rhode', 65)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="img/Glitter wet n wild.jpg" alt="Glitter Wet n Wild">
+        <h3>Glitter Wet n Wild</h3>
+        <p>$60</p>
+        <button onclick="agregarCarrito('Glitter Wet n Wild', 60)">Agregar al carrito</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Gloss Up</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
